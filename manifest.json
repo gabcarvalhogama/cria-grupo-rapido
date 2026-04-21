@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Cria Grupo WhatsApp",
+  "version": "1.0.0",
+  "description": "Cria grupo no WhatsApp via Evolution API",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"]
+}

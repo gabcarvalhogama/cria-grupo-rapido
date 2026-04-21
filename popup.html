@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cria Grupo WhatsApp</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="#25D366"/>
+        <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.656 1.438 5.168L2 22l4.975-1.406A9.956 9.956 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.952 7.952 0 01-4.273-1.244l-.306-.182-3.175.898.897-3.098-.2-.318A7.952 7.952 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z" fill="#25D366"/>
+      </svg>
+      <h1>Cria Grupo WhatsApp</h1>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="criar">Criar Grupo</button>
+      <button class="tab" data-tab="config">Configurar</button>
+    </div>
+
+    <div id="tab-criar" class="tab-content active">
+      <div class="form-group">
+        <label for="groupName">Nome do grupo <span class="saved-badge">salvo</span></label>
+        <input type="text" id="groupName" placeholder="Ex: Grupo Jurídico 01" />
+      </div>
+      <div class="form-group">
+        <label for="number1">Número 1 (com DDI) <span class="saved-badge">salvo</span></label>
+        <input type="text" id="number1" placeholder="5511999999999" />
+      </div>
+      <div class="form-group">
+        <label for="number2">Número 2 (com DDI) <span class="saved-badge">salvo</span></label>
+        <input type="text" id="number2" placeholder="5511888888888" />
+      </div>
+
+      <div id="extraNumbers"></div>
+
+      <button id="btnAddNumber" class="btn-add">+ Número</button>
+
+      <button id="btnCriar" class="btn-primary">Criar Grupo</button>
+      <div id="status" class="status hidden"></div>
+    </div>
+
+    <div id="tab-config" class="tab-content">
+      <div class="form-group">
+        <label for="baseUrl">URL da API</label>
+        <input type="text" id="baseUrl" placeholder="https://sua-api.com" />
+      </div>
+      <div class="form-group">
+        <label for="instance">Instance Name</label>
+        <input type="text" id="instance" placeholder="minha-instancia" />
+      </div>
+      <div class="form-group">
+        <label for="apikey">API Key</label>
+        <input type="password" id="apikey" placeholder="sua-chave-api" />
+      </div>
+      <div class="form-group">
+        <label for="imageUrl">Imagem padrão do grupo (URL) <span class="saved-badge">salvo</span></label>
+        <input type="text" id="imageUrl" placeholder="https://exemplo.com/foto.jpg" />
+        <span class="field-hint">Opcional — aplicada automaticamente após criar o grupo</span>
+      </div>
+      <button id="btnSalvar" class="btn-secondary">Salvar Configurações</button>
+      <div id="statusConfig" class="status hidden"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
